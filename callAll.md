@@ -15,4 +15,4 @@ const doCalculations = callAll(
 const results = doCalculations(2); // [3,1,4]
 ```
 
-This function is very useful for when you want to fire off many sideEffects in one call.
+This function is very useful for when you want to fire off many side effects in one call.
