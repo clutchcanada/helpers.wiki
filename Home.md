@@ -6,6 +6,4 @@ Functions:
 - [callAll](https://github.com/clutchcanada/helpers/wiki/callAll)
 - [createValidationFunction](https://github.com/clutchcanada/helpers/wiki/createValidationFunction)
 - [emptyStringWhenLessThanZero](https://github.com/clutchcanada/helpers/wiki/emptyStringWhenLessThanZero)
-
-Deprecated:
-- [extractKey [Deprecated]](https://github.com/clutchcanada/helpers/wiki/extractKey-%5BDeprecated%5D)
+- [extractKey [deprecated]](https://github.com/clutchcanada/helpers/wiki/extractKey-%5BDeprecated%5D)
