@@ -6,5 +6,5 @@ const elementWidth = calculateElementAttr("MY_ELEMENT", "width");
 ```
 
 Params:
- id: String - the id of the element you wish to query
- attribute: String - the name of the property of the element you wish to query
+ - `id: String` : the id of the element you wish to query
+ - `attribute: String` : the name of the property of the element you wish to query
