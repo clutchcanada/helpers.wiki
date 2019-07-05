@@ -5,3 +5,4 @@ Functions:
 - [calculateElementAttr](https://github.com/clutchcanada/helpers/wiki/calculateElementAttr)
 - [callAll](https://github.com/clutchcanada/helpers/wiki/callAll)
 - [createValidationFunction](https://github.com/clutchcanada/helpers/wiki/createValidationFunction)
+- [emptyStringWhenLessThanZero](https://github.com/clutchcanada/helpers/wiki/emptyStringWhenLessThanZero)
